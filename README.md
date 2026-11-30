@@ -2,6 +2,12 @@
 
 고교학점제 및 온라인 공동교육과정 수강신청을 바탕으로 시간표를 직관적으로 편성하고, 백엔드 영구 보존 및 파스텔톤 시간표 엑셀 다운로드를 지원하는 웹 애플리케이션입니다.
 
+## 🌐 접속 사이트
+
+- **웹 사이트 (GitHub Pages)**: https://dydrb87-eng.github.io/timetableSETTING/
+- **GitHub 저장소**: https://github.com/dydrb87-eng/timetableSETTING
+- **로컬 실행 접속 주소**: `http://localhost:3000` (`npm start` 실행 시)
+
 ---
 
 ## 📌 주요 워크플로우 및 최신 기능
